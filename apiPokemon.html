@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="imgs/iconPokebola.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <title>Pokedéx</title>
+</head>
+<body>
+
+    <div id="bemVindo">
+        <h2>Bem-vindo à Pokédex!</h2>
+        <p>Clique para entrar</p>
+        <button onclick="iniciarPokedex()">Entrar</button> 
+    </div>
+
+    <div id="pokedexConteudo" style="display: none;"></div>
+
+    <div class="painel">
+        <img src="imgs/pokebola.png" class="pokebola">
+        <h1> Pokedéx </h1>
+
+        <div id="tela"></div>
+
+        <label>
+            Digite o nome do pokemon:
+            <br>
+            <input type="text" id="pokemon">
+            <br>
+        </label>
+
+        <button onclick="buscarPokemon()"><i class="fa-solid fa-magnifying-glass fa-2xl"></i></button>
+        <br>
+
+        <button onclick="anterior()"><i class="fa-solid fa-left-long fa-2xl"></i></button>
+        <button onclick="proximo()"><i class="fa-solid fa-right-long fa-2xl"></i></button>
+        <button onclick="aleatorio()" style="width: 7vw;"><i class="fa-solid fa-dice fa-2xl"></i></button>
+    </div>
+
+    <div id="div_msg"></div>
+    <script src="script.js"></script>
+</body>
+</html>
